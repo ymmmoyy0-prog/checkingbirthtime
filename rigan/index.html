@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>查詢你的日干｜妙禧堂</title>
+<meta name="description" content="輸入出生資料，從你的八字中，找出代表你自己的那一個字。">
+<meta property="og:title" content="查詢你的日干｜妙禧堂">
+<meta property="og:description" content="輸入出生資料，從你的八字中，找出代表你自己的那一個字。">
+<meta name="theme-color" content="#FBF8F1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ 首屏 ============ -->
+<main id="intro" class="screen">
+  <div class="frame" aria-hidden="true"></div>
+  <div class="intro-inner">
+    <div class="logo"><span class="rule"></span><span class="logo-text">妙禧堂</span><span class="seal">禧</span><span class="rule"></span></div>
+    <h1 class="title" aria-label="查詢你的日干"><span>查</span><span>詢</span><span>你</span><span>的</span><span>日</span><span>干</span></h1>
+    <p class="lede fade-in">輸入出生資料，從你的八字中，找出代表你自己的那一個字。</p>
+
+    <form id="form" class="fade-in" novalidate>
+      <div class="tabs" role="tablist" aria-label="曆法">
+        <button type="button" class="tab fb is-on" role="tab" aria-selected="true" data-cal="solar">公曆</button>
+        <button type="button" class="tab fb" role="tab" aria-selected="false" data-cal="lunar">農曆</button>
+        <span class="tab-line" aria-hidden="true"></span>
+      </div>
+
+      <div class="field" id="f-date">
+        <span class="label" id="lb-date">出生日期</span>
+        <div class="row3">
+          <label class="sel fb"><span class="sr">年</span><select id="y" aria-labelledby="lb-date"></select></label>
+          <label class="sel fb"><span class="sr">月</span><select id="m"></select></label>
+          <label class="sel fb"><span class="sr">日</span><select id="d"></select></label>
+        </div>
+        <label class="check" id="leap-wrap" hidden><input type="checkbox" id="leap"><span>閏月</span></label>
+        <p class="err" id="err-date" role="alert"></p>
+      </div>
+
+      <div class="field" id="f-time">
+        <span class="label">出生時間</span>
+        <div class="row-time">
+          <label class="sel fb"><span class="sr">時</span><select id="hh"></select></label>
+          <span class="colon">:</span>
+          <label class="sel fb"><span class="sr">分</span><select id="mm"></select></label>
+          <label class="check"><input type="checkbox" id="notime"><span>不知道</span></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="label">出生地</span>
+        <button type="button" id="place-btn" class="sel fb place-btn" aria-haspopup="dialog">
+          <span id="place-name">香港</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        </button>
+      </div>
+
+      <button type="submit" id="go" class="btn-solid fb"><span class="go-text">查看我的日干</span></button>
+    </form>
+  </div>
+</main>
+
+<!-- ============ 出生地面板 ============ -->
+<div id="sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <div class="sheet-panel">
+    <div class="sheet-grip" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <span id="sheet-title">出生地</span>
+      <button type="button" class="txt-btn fb" data-close>完成</button>
+    </div>
+    <div class="sheet-list" id="place-list"></div>
+    <div class="sheet-other" id="other-wrap" hidden>
+      <label class="sel fb"><span class="sr">時區</span><select id="tz-other"></select></label>
+    </div>
+    <div class="sheet-foot">
+      <button type="button" id="dst-toggle" class="switch-row fb" role="switch" aria-checked="false">
+        <span>出生時正值夏令時間</span>
+        <span class="switch" aria-hidden="true"><span class="knob"></span></span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 排盤揭曉 ============ -->
+<div id="reveal" class="reveal" hidden aria-live="polite">
+  <div class="reveal-label">你的八字</div>
+  <div class="pillars reveal-pillars">
+    <div class="pc"><span class="pl">年柱</span><span class="pg"></span><span class="pz"></span></div>
+    <div class="pc"><span class="pl">月柱</span><span class="pg"></span><span class="pz"></span></div>
+    <div class="pc is-day"><span class="pl">日柱</span><span class="pg"></span><span class="pz"></span></div>
+    <div class="pc"><span class="pl">時柱</span><span class="pg"></span><span class="pz"></span></div>
+  </div>
+  <div class="reveal-wash" aria-hidden="true"></div>
+</div>
+
+<!-- ============ 結果 ============ -->
+<div id="result" class="screen" hidden>
+  <header class="hero" id="hero">
+    <div class="hero-text">
+      <div class="hero-label">你的日干是</div>
+      <div class="hero-main">
+        <span class="hero-stem" id="r-stem"></span>
+        <div>
+          <div class="hero-name" id="r-name"></div>
+          <div class="hero-title" id="r-title"></div>
+        </div>
+      </div>
+      <div class="hero-kw" id="r-kw"></div>
+    </div>
+    <div class="hero-art" id="r-art"></div>
+    <button type="button" class="scroll-cue fb" id="cue" aria-label="向下查看更多">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </header>
+
+  <section class="sec reveal-sec">
+    <div class="sec-head"><span class="dia"></span><h2>你的八字</h2><span class="line"></span></div>
+    <div class="pillars result-pillars" id="r-pillars"></div>
+    <p class="note">日柱上面那一個字就是日干，命理上用它代表你自己。</p>
+  </section>
+
+  <section class="sec band reveal-sec">
+    <div class="sec-head"><span class="dia"></span><h2 id="r-you"></h2><span class="line"></span></div>
+    <div id="r-lines"></div>
+  </section>
+
+  <section class="sec reveal-sec">
+    <div class="sec-head"><span class="dia"></span><h2>與你相合的天干</h2><span class="line"></span></div>
+    <button type="button" class="mate fb" id="r-mate"></button>
+  </section>
+
+  <section class="sec actions reveal-sec">
+    <button type="button" id="share" class="btn-solid fb">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2v10M5 6l4-4 4 4M3 11v5h12v-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span>分享到 Instagram</span>
+    </button>
+    <button type="button" id="save" class="txt-btn fb">儲存結果圖片</button>
+  </section>
+
+  <section class="cta reveal-sec">
+    <div class="cta-title">日干只是起點</div>
+    <p>想了解更多個人命盤，可以私訊妙禧堂。</p>
+    <a class="btn-gold fb" href="https://ig.me/m/heymiu.studio" target="_blank" rel="noopener">私訊 @heymiu.studio</a>
+  </section>
+
+  <section class="sec reveal-sec" id="dex">
+    <div class="sec-head"><span class="dia"></span><h2>十天干圖鑑</h2><span class="line"></span></div>
+    <p class="note">查查身邊人是哪一個字。</p>
+    <div id="dex-list"></div>
+  </section>
+
+  <footer class="foot">
+    <button type="button" id="again" class="txt-btn fb">重新查詢</button>
+    <div class="logo"><span class="rule"></span><span class="logo-text">妙禧堂</span><span class="rule"></span></div>
+  </footer>
+</div>
+
+<!-- ============ 分享圖後備畫面 ============ -->
+<div id="shot" class="shot" hidden role="dialog" aria-modal="true" aria-label="結果圖片">
+  <img id="shot-img" alt="你的日干結果圖">
+  <p class="shot-tip">長按圖片儲存，再到 Instagram 分享</p>
+  <div class="shot-btns">
+    <a id="shot-dl" class="btn-gold fb" download="我的日干.png">下載圖片</a>
+    <a class="txt-btn light fb" href="https://www.instagram.com/" target="_blank" rel="noopener">返回 Instagram</a>
+    <button type="button" class="txt-btn light fb" data-shot-close>關閉</button>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="illus.js"></script>
+<script src="lunar.min.js" defer></script>
+<script src="engine.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

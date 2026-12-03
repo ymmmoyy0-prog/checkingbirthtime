@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 400" width="405" height="400">
+  <rect width="405" height="400" fill="#C0782E"/>
+  <!-- mountain range behind -->
+  <path d="M-20 260 L80 110 L150 200 L230 70 L340 230 L420 150 L420 300 L-20 300 Z" fill="#9A5E1F"/>
+  <path d="M80 110 L62 138 L80 130 L96 140 Z M230 70 L208 104 L230 94 L252 106 Z M420 150 L398 178 L414 172 Z" fill="#F3ECDD"/>
+  <path d="M-20 300 L60 220 L130 280 L200 230 L280 290 L360 240 L420 280 L420 330 L-20 330 Z" fill="#8A531A"/>
+  <!-- clouds -->
+  <g fill="none" stroke="#EBCB8E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <g transform="translate(290 70) scale(0.8)"><path d="M0 20 h86 q12 0 12 -10 q0 -12 -14 -10 q2 -16 -16 -16 q-12 0 -16 10 q-6 -14 -22 -10 q-14 4 -10 18 q-14 -2 -16 8 q-2 10 10 10"/></g>
+  </g>
+  <!-- summit rock he stands on -->
+  <path d="M80 400 L120 320 Q202 300 290 322 L330 400 Z" fill="#6E3F17"/>
+  <path d="M120 320 Q202 300 290 322 L282 334 Q202 316 128 334 Z" fill="#8E5420"/>
+  <ellipse cx="204" cy="330" rx="66" ry="8" fill="#3E2008" opacity="0.4"/>
+
+  <!-- wide sturdy legs -->
+  <path d="M176 268 L166 326" stroke="#3E2A1A" stroke-width="20"/>
+  <path d="M232 268 L242 326" stroke="#3E2A1A" stroke-width="20"/>
+  <path d="M148 334 q2 -12 16 -12 h12 v12 z" fill="#2B2420"/>
+  <path d="M232 334 v-12 h12 q14 0 16 12 z" fill="#2B2420"/>
+
+  <!-- broad robe -->
+  <path d="M164 156 Q204 140 244 156 L258 280 Q204 292 150 280 Z" fill="#7A4A1E"/>
+  <path d="M150 280 Q204 292 258 280" stroke="#D4B474" stroke-width="5" fill="none"/>
+  <path d="M190 150 L204 176 L218 150" stroke="#F3ECDD" stroke-width="7" fill="none" stroke-linejoin="round"/>
+  <rect x="156" y="236" width="96" height="12" fill="#3E2A1A"/>
+  <rect x="198" y="234" width="12" height="16" fill="#D4B474"/>
+  <!-- arms folded across chest -->
+  <path d="M166 166 Q150 196 172 214 L238 214 Q258 196 242 166 Z" fill="#6A3F17"/>
+  <path d="M168 208 L240 192" stroke="#7A4A1E" stroke-width="22" stroke-linecap="round"/>
+  <path d="M168 196 L240 212" stroke="#6A3F17" stroke-width="22" stroke-linecap="round"/>
+  <path d="M232 214 l10 -4 M164 194 l10 4" stroke="#D4B474" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="246" cy="190" r="9" fill="#F4D9BE"/>
+  <circle cx="162" cy="214" r="9" fill="#F4D9BE"/>
+
+  <!-- neck + head -->
+  <rect x="196" y="128" width="16" height="18" fill="#F0D2B4"/>
+  <circle cx="204" cy="104" r="31" fill="#F4D9BE"/>
+  <!-- neat short hair + small topknot -->
+  <path d="M172 104 Q170 72 204 70 Q238 72 236 104 Q232 86 220 84 Q204 92 188 84 Q176 88 172 104 Z" fill="#2B2420"/>
+  <ellipse cx="204" cy="64" rx="11" ry="9" fill="#2B2420"/>
+  <rect x="196" y="66" width="16" height="5" fill="#D4B474"/>
+  <!-- calm face -->
+  <path d="M182 94 h15 M211 94 h15" stroke="#2B2420" stroke-width="4" stroke-linecap="round"/>
+  <path d="M184 106 q6 3 12 0 M212 106 q6 3 12 0" stroke="#2B2420" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="182" cy="118" rx="7" ry="4" fill="#E89A8A" opacity="0.6"/>
+  <ellipse cx="226" cy="118" rx="7" ry="4" fill="#E89A8A" opacity="0.6"/>
+  <path d="M198 120 q6 4 12 0" stroke="#A8574A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+
+  <!-- little bird on shoulder -->
+  <g transform="translate(246 146)">
+    <ellipse cx="0" cy="0" rx="12" ry="9" fill="#F3ECDD"/>
+    <circle cx="8" cy="-6" r="6" fill="#F3ECDD"/>
+    <path d="M13 -6 l6 1.5 l-6 1.5 z" fill="#F2A33A"/>
+    <circle cx="9.5" cy="-7" r="1.4" fill="#2B2420"/>
+    <path d="M-12 -2 l-8 -4 l2 8 z" fill="#E6DCC6"/>
+    <path d="M-2 -2 q-6 -8 -12 -2" stroke="#D9CFBA" stroke-width="2" fill="none"/>
+  </g>
+  <!-- small rabbit peeking behind leg -->
+  <g transform="translate(270 316)">
+    <ellipse cx="0" cy="0" rx="13" ry="10" fill="#F3ECDD"/>
+    <circle cx="-8" cy="-10" r="8" fill="#F3ECDD"/>
+    <ellipse cx="-12" cy="-24" rx="3" ry="9" fill="#F3ECDD"/><ellipse cx="-5" cy="-25" rx="3" ry="9" fill="#F3ECDD"/>
+    <ellipse cx="-5" cy="-25" rx="1.4" ry="6" fill="#F2B6B6"/>
+    <circle cx="-11" cy="-11" r="1.4" fill="#2B2420"/>
+    <circle cx="-15" cy="-8" r="1.2" fill="#E89A8A"/>
+  </g>
+</svg>

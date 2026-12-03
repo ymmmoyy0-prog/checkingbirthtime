@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 400" width="405" height="400">
+  <rect width="405" height="400" fill="#F2C230"/>
+  <!-- moon gate + sparkle field -->
+  <circle cx="202" cy="196" r="132" fill="#F6D25C"/>
+  <circle cx="202" cy="196" r="132" fill="none" stroke="#FFF3C4" stroke-width="3"/>
+  <circle cx="202" cy="196" r="120" fill="none" stroke="#FFF3C4" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+  <g fill="#FFF8DC">
+    <path d="M58 92 l4 11 l11 4 l-11 4 l-4 11 l-4 -11 l-11 -4 l11 -4 z"/>
+    <path d="M352 70 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 z"/>
+    <path d="M330 250 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z"/>
+    <path d="M78 262 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z"/>
+  </g>
+  <!-- floor -->
+  <path d="M0 336 Q202 318 405 336 L405 400 L0 400 Z" fill="#E3B226"/>
+  <path d="M0 362 Q202 346 405 362" stroke="#CC9F1F" stroke-width="2" fill="none"/>
+  <g fill="#FFFDF5"><circle cx="70" cy="356" r="5"/><circle cx="86" cy="364" r="3.5"/><circle cx="330" cy="352" r="4.5"/><circle cx="348" cy="362" r="3"/></g>
+  <ellipse cx="202" cy="352" rx="70" ry="9" fill="#8F6C10" opacity="0.3"/>
+
+  <!-- skirt -->
+  <path d="M172 222 L232 222 L268 346 Q202 360 136 346 Z" fill="#18306E"/>
+  <path d="M136 346 Q202 360 268 346" stroke="#D4B474" stroke-width="7" fill="none"/>
+  <path d="M141 330 Q202 343 263 330" stroke="#D4B474" stroke-width="1.6" fill="none"/>
+  <g fill="#D4B474">
+    <g transform="translate(176 292)"><circle r="6"/><circle cx="-8" cy="-3" r="4.5"/><circle cx="8" cy="-3" r="4.5"/><circle cx="-5" cy="6" r="4.5"/><circle cx="5" cy="6" r="4.5"/></g>
+    <g transform="translate(226 304) scale(0.8)"><circle r="6"/><circle cx="-8" cy="-3" r="4.5"/><circle cx="8" cy="-3" r="4.5"/><circle cx="-5" cy="6" r="4.5"/><circle cx="5" cy="6" r="4.5"/></g>
+    <g transform="translate(198 266) scale(0.6)"><circle r="6"/><circle cx="-8" cy="-3" r="4.5"/><circle cx="8" cy="-3" r="4.5"/><circle cx="-5" cy="6" r="4.5"/><circle cx="5" cy="6" r="4.5"/></g>
+  </g>
+  <g fill="#C9341D"><circle cx="176" cy="292" r="2.4"/><circle cx="226" cy="304" r="2"/><circle cx="198" cy="266" r="1.6"/></g>
+  <path d="M178 290 q-14 6 -20 -4 M224 302 q14 2 18 -8" stroke="#D4B474" stroke-width="1.6" fill="none"/>
+  <ellipse cx="186" cy="352" rx="10" ry="5" fill="#D4B474"/>
+  <ellipse cx="220" cy="352" rx="10" ry="5" fill="#D4B474"/>
+
+  <!-- jade pendant -->
+  <path d="M216 232 v12" stroke="#C9341D" stroke-width="2"/>
+  <circle cx="216" cy="252" r="8" fill="#9FD8C0"/><circle cx="216" cy="252" r="3" fill="#F2C230"/>
+  <path d="M212 260 l-2 26 M216 260 v28 M220 260 l2 26" stroke="#C9341D" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- torso -->
+  <path d="M178 160 Q202 150 226 160 L234 228 Q202 238 170 228 Z" fill="#18306E"/>
+  <path d="M202 156 Q214 172 226 200" stroke="#D4B474" stroke-width="2.4" fill="none"/>
+  <g fill="#D4B474"><circle cx="212" cy="172" r="2.6"/><circle cx="219" cy="184" r="2.6"/><circle cx="224" cy="197" r="2.6"/></g>
+  <path d="M190 176 q6 -6 12 0 q-6 4 -12 0 z M184 196 q5 -5 10 0 q-5 4 -10 0 z" fill="#D4B474" opacity="0.8"/>
+  <rect x="170" y="222" width="64" height="10" fill="#D4B474"/>
+  <rect x="191" y="146" width="22" height="13" rx="2" fill="#18306E" stroke="#D4B474" stroke-width="2.4"/>
+
+  <path d="M170 162 Q202 148 234 162 L242 180 q-7 9 -15 2 q-7 11 -16 2 q-9 11 -18 0 q-9 11 -16 -2 q-8 7 -15 -2 Z" fill="#C9341D" stroke="#D4B474" stroke-width="2.4" stroke-linejoin="round"/>
+  <g fill="#F2C230"><circle cx="186" cy="170" r="2.2"/><circle cx="202" cy="172" r="2.2"/><circle cx="218" cy="170" r="2.2"/></g>
+  <rect x="191" y="146" width="22" height="13" rx="2" fill="#18306E" stroke="#D4B474" stroke-width="2.4"/>
+  <!-- right arm (viewer right): hand at waist holding closed fan -->
+  <path d="M222 164 Q252 186 256 228 L236 232 Q232 200 214 178 Z" fill="#18306E"/>
+  <path d="M256 228 L236 232" stroke="#D4B474" stroke-width="4" stroke-linecap="round"/>
+  <path d="M244 232 L264 278" stroke="#B8862B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M244 232 L264 278" stroke="#D4B474" stroke-width="2" stroke-dasharray="3 4"/>
+  <circle cx="246" cy="236" r="7" fill="#F4D9BE"/>
+
+  <!-- left arm (viewer left): raising mirror -->
+  <path d="M182 164 Q160 178 146 160 L160 140 Q168 156 190 158 Z" fill="#18306E"/>
+  <path d="M146 160 L160 140" stroke="#D4B474" stroke-width="4" stroke-linecap="round"/>
+  <path d="M150 138 L144 124" stroke="#B8862B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="138" cy="104" r="23" fill="#B8862B"/>
+  <circle cx="138" cy="104" r="18" fill="#FFF3C4"/>
+  <path d="M128 96 l10 -6 M126 104 l18 -12" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="138" cy="104" r="21" fill="none" stroke="#D4B474" stroke-width="1.5" stroke-dasharray="2 3"/>
+  <circle cx="153" cy="140" r="7.5" fill="#F4D9BE"/>
+
+  <!-- neck + head -->
+  <rect x="195" y="134" width="14" height="16" fill="#F0D2B4"/>
+  <!-- back hair mass -->
+  <path d="M168 112 Q164 140 176 150 L228 150 Q240 140 236 112 Z" fill="#2B2420"/>
+  <circle cx="202" cy="110" r="31" fill="#F4D9BE"/>
+  <!-- buns -->
+  <ellipse cx="174" cy="66" rx="20" ry="15" fill="#2B2420"/>
+  <ellipse cx="230" cy="66" rx="20" ry="15" fill="#2B2420"/>
+  <ellipse cx="202" cy="58" rx="22" ry="18" fill="#2B2420"/>
+  <!-- bangs: side part -->
+  <path d="M170 118 Q164 78 202 76 Q240 78 234 118 Q232 94 208 88 Q202 93 196 88 Q172 94 170 118 Z" fill="#2B2420"/>
+  <!-- hairpins & ornaments -->
+  <path d="M160 52 L190 78" stroke="#D4B474" stroke-width="3" stroke-linecap="round"/>
+  <path d="M246 50 L214 76" stroke="#D4B474" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#D4B474">
+    <g transform="translate(202 48)"><circle r="5"/><circle cx="0" cy="-8" r="4"/><circle cx="7.6" cy="-2.5" r="4"/><circle cx="4.7" cy="6.5" r="4"/><circle cx="-4.7" cy="6.5" r="4"/><circle cx="-7.6" cy="-2.5" r="4"/></g>
+  </g>
+  <circle cx="202" cy="48" r="3" fill="#C9341D"/>
+  <g transform="translate(234 74)"><circle r="9" fill="#E8798A"/><circle cx="-7" cy="-5" r="7" fill="#F09AA6"/><circle cx="7" cy="-5" r="7" fill="#F09AA6"/><circle cx="0" cy="7" r="7" fill="#F09AA6"/><circle r="4" fill="#F2C230"/></g>
+  <!-- dangling pearl strings (bu yao) -->
+  <g stroke="#D4B474" stroke-width="1.4">
+    <path d="M160 52 v38"/><path d="M152 46 v30"/><path d="M246 50 v36"/><path d="M254 44 v28"/>
+  </g>
+  <g fill="#FFFDF5">
+    <circle cx="160" cy="66" r="3"/><circle cx="160" cy="78" r="3"/><circle cx="160" cy="92" r="4"/>
+    <circle cx="152" cy="62" r="2.6"/><circle cx="152" cy="78" r="3.4"/>
+    <circle cx="246" cy="64" r="3"/><circle cx="246" cy="76" r="3"/><circle cx="246" cy="89" r="4"/>
+    <circle cx="254" cy="58" r="2.6"/><circle cx="254" cy="74" r="3.4"/>
+  </g>
+  <!-- earrings -->
+  <path d="M172 120 v8 M232 120 v8" stroke="#D4B474" stroke-width="1.4"/>
+  <circle cx="172" cy="131" r="3.6" fill="#FFFDF5"/><circle cx="232" cy="131" r="3.6" fill="#FFFDF5"/>
+  <!-- face: poised, admiring the mirror -->
+  <path d="M178 101 q8 -7 16 -3" stroke="#2B2420" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <path d="M209 98 q9 -4 16 3" stroke="#2B2420" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="184" cy="113" rx="3.4" ry="3.4" fill="#2B2420"/>
+  <ellipse cx="214" cy="113" rx="3.4" ry="3.4" fill="#2B2420"/>
+  <path d="M192 110 q-6 -4 -13 0 l-3 -3" stroke="#2B2420" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 110 q6 -4 13 0 l3 -3" stroke="#2B2420" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="183" cy="112" r="1" fill="#FFFFFF"/><circle cx="213" cy="112" r="1" fill="#FFFFFF"/>
+  <ellipse cx="181" cy="124" rx="7" ry="4" fill="#E89A8A" opacity="0.7"/>
+  <ellipse cx="222" cy="124" rx="7" ry="4" fill="#E89A8A" opacity="0.7"/>
+  <path d="M194 126 q7 7 14 0 q-7 3 -14 0 z" fill="#C9341D"/>
+  <path d="M202 90 l3 4 l-3 4 l-3 -4 z" fill="#C9341D"/>
+</svg>

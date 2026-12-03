@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 400" width="405" height="400">
+  <rect width="405" height="400" fill="#1E88D6"/>
+  <!-- rain -->
+  <g fill="#CDE7FA" opacity="0.9">
+    <path d="M40 60 q-5 9 0 12 q5 -3 0 -12 z"/><path d="M90 130 q-5 9 0 12 q5 -3 0 -12 z"/><path d="M60 220 q-5 9 0 12 q5 -3 0 -12 z"/>
+    <path d="M330 50 q-5 9 0 12 q5 -3 0 -12 z"/><path d="M370 140 q-5 9 0 12 q5 -3 0 -12 z"/><path d="M350 230 q-5 9 0 12 q5 -3 0 -12 z"/>
+    <path d="M140 40 q-5 9 0 12 q5 -3 0 -12 z"/><path d="M280 110 q-5 9 0 12 q5 -3 0 -12 z"/><path d="M20 160 q-5 9 0 12 q5 -3 0 -12 z"/>
+  </g>
+  <!-- pond -->
+  <path d="M0 300 Q200 280 405 300 L405 400 L0 400 Z" fill="#1A7BC4"/>
+  <path d="M0 340 Q200 324 405 340 L405 400 L0 400 Z" fill="#166DAE"/>
+  <g fill="none" stroke="#CDE7FA" stroke-width="2" opacity="0.8">
+    <ellipse cx="80" cy="330" rx="24" ry="5"/><ellipse cx="80" cy="330" rx="12" ry="2.5"/>
+    <ellipse cx="330" cy="356" rx="22" ry="5"/>
+  </g>
+  <!-- lotus leaf with dew -->
+  <g transform="translate(310 322)">
+    <ellipse rx="44" ry="13" fill="#23A55A"/>
+    <path d="M0 0 L-40 -4 M0 0 L-24 10 M0 0 L20 11 M0 0 L40 -2 M0 0 L10 -12" stroke="#1C8A4B" stroke-width="1.6"/>
+    <circle cx="-6" cy="-4" r="6" fill="#CDE7FA"/><circle cx="-8" cy="-6" r="2" fill="#FFFFFF"/>
+  </g>
+  <ellipse cx="190" cy="324" rx="52" ry="7" fill="#0A3557" opacity="0.35"/>
+
+  <!-- long dress -->
+  <path d="M166 214 L214 214 L232 320 Q190 330 148 320 Z" fill="#CDE7FA"/>
+  <path d="M148 320 Q190 330 232 320" stroke="#5DA9E3" stroke-width="4" fill="none"/>
+  <path d="M178 230 Q174 270 176 318 M202 230 Q208 270 206 318" stroke="#B5DAF5" stroke-width="2" fill="none"/>
+  <ellipse cx="178" cy="324" rx="8" ry="4.5" fill="#18306E"/>
+  <ellipse cx="202" cy="324" rx="8" ry="4.5" fill="#18306E"/>
+  <!-- top -->
+  <path d="M168 150 Q190 140 212 150 L218 220 Q190 228 162 220 Z" fill="#F3ECDD"/>
+  <path d="M180 148 L190 172 L200 148" stroke="#5DA9E3" stroke-width="4" fill="none" stroke-linejoin="round"/>
+  <rect x="162" y="206" width="56" height="8" fill="#5DA9E3"/>
+  <!-- umbrella over shoulder (oil-paper, navy and gold) -->
+  <g transform="rotate(-16 160 78)">
+    <path d="M114 200 L160 40" stroke="#6B4423" stroke-width="4" stroke-linecap="round"/>
+    <path d="M78 84 Q160 -6 242 84 q-10 -9 -20.5 0 q-10 -9 -20.5 0 q-10 -9 -20.5 0 q-10 -9 -20.5 0 q-10 -9 -20.5 0 q-10 -9 -20.5 0 q-10 -9 -20.5 0 q-10 -9 -20.5 0 z" fill="#18306E"/>
+    <path d="M160 38 L98 84 M160 38 L139 84 M160 38 L181 84 M160 38 L222 84" stroke="#D4B474" stroke-width="1.6"/>
+    <path d="M78 84 Q160 -6 242 84" stroke="#D4B474" stroke-width="2.4" fill="none"/>
+    <circle cx="160" cy="38" r="4" fill="#D4B474"/>
+  </g>
+  <!-- back arm holding umbrella -->
+  <path d="M172 158 Q154 180 152 206" stroke="#F3ECDD" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <circle cx="150" cy="208" r="7" fill="#F4D9BE"/>
+  <!-- front arm extended, palm up catching a drop -->
+  <path d="M208 160 Q236 176 256 176" stroke="#F3ECDD" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <ellipse cx="264" cy="176" rx="10" ry="5" fill="#F4D9BE"/>
+  <path d="M266 156 q-5 9 0 12 q5 -3 0 -12 z" fill="#CDE7FA"/>
+  <g stroke="#CDE7FA" stroke-width="1.6" stroke-linecap="round"><path d="M256 168 l-4 -4"/><path d="M276 168 l4 -4"/></g>
+
+  <!-- neck + head turned toward hand -->
+  <rect x="183" y="126" width="14" height="16" fill="#F0D2B4"/>
+  <circle cx="190" cy="104" r="29" fill="#F4D9BE"/>
+  <!-- long straight hair with side-swept bangs -->
+  <path d="M162 106 Q158 72 190 70 Q222 72 220 106 L224 168 Q212 150 214 112 Q210 90 186 86 Q172 96 166 112 L164 168 Q156 140 162 106 Z" fill="#2B2420"/>
+  <path d="M166 100 Q174 76 210 80 Q196 84 186 98 Z" fill="#2B2420"/>
+  <path d="M210 82 l10 -8 l4 10 z" fill="#5DA9E3"/>
+  <circle cx="216" cy="80" r="3" fill="#FFFFFF"/>
+  <!-- curious, observant eyes looking right -->
+  <path d="M176 94 q6 -3 11 0 M198 94 q6 -3 11 0" stroke="#2B2420" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="184" cy="105" rx="3.4" ry="4" fill="#2B2420"/>
+  <ellipse cx="206" cy="105" rx="3.4" ry="4" fill="#2B2420"/>
+  <circle cx="185" cy="103" r="1.2" fill="#FFFFFF"/><circle cx="207" cy="103" r="1.2" fill="#FFFFFF"/>
+  <ellipse cx="176" cy="116" rx="6" ry="3.6" fill="#E89A8A" opacity="0.6"/>
+  <ellipse cx="210" cy="116" rx="6" ry="3.6" fill="#E89A8A" opacity="0.6"/>
+  <ellipse cx="196" cy="120" rx="2.6" ry="2" fill="#A8574A"/>
+</svg>

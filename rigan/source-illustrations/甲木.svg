@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 400" width="405" height="400">
+  <rect width="405" height="400" fill="#23A55A"/>
+  <!-- sun rays behind -->
+  <g stroke="#4CC27A" stroke-width="10" stroke-linecap="round" opacity="0.5">
+    <path d="M300 60 L340 20"/><path d="M320 96 L380 80"/><path d="M270 40 L276 -6"/>
+  </g>
+  <!-- giant tree -->
+  <path d="M68 330 L80 150 Q84 120 96 110 L112 110 Q120 126 120 150 L126 330 Z" fill="#6B4423"/>
+  <path d="M96 200 L60 168 M112 170 L150 140" stroke="#6B4423" stroke-width="10" stroke-linecap="round"/>
+  <path d="M90 300 q6 -40 0 -80 M108 290 q-4 -30 2 -60" stroke="#5A381C" stroke-width="3" fill="none"/>
+  <g fill="#178A46"><circle cx="100" cy="86" r="66"/><circle cx="40" cy="130" r="44"/><circle cx="160" cy="124" r="48"/></g>
+  <g fill="#1C9950"><circle cx="96" cy="50" r="44"/><circle cx="50" cy="92" r="32"/><circle cx="150" cy="80" r="34"/></g>
+  <g fill="#4CC27A"><circle cx="80" cy="40" r="16"/><circle cx="140" cy="66" r="12"/><circle cx="36" cy="110" r="10"/></g>
+  <!-- hill -->
+  <path d="M0 320 Q200 280 405 312 L405 400 L0 400 Z" fill="#198445"/>
+  <path d="M0 356 Q200 330 405 350 L405 400 L0 400 Z" fill="#15733C"/>
+  <g stroke="#7FD39B" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M340 330 v-14 M340 320 q-8 -2 -10 -10 M340 318 q8 -2 10 -10"/>
+    <path d="M30 360 v-10 M30 354 q-6 -2 -8 -8 M30 352 q6 -2 8 -8"/>
+  </g>
+  <ellipse cx="250" cy="334" rx="54" ry="8" fill="#0B4A25" opacity="0.35"/>
+
+  <!-- legs: firm stance -->
+  <path d="M236 270 L230 330" stroke="#2B2420" stroke-width="15"/>
+  <path d="M262 270 L270 330" stroke="#2B2420" stroke-width="15"/>
+  <path d="M216 336 q2 -10 14 -10 h8 v10 z" fill="#2B2420"/>
+  <path d="M262 336 v-10 h8 q12 0 14 10 z" fill="#2B2420"/>
+
+  <!-- long robe, straight lines -->
+  <path d="M228 150 Q250 142 272 150 L284 300 L216 300 Z" fill="#146B38"/>
+  <path d="M216 300 L284 300" stroke="#D4B474" stroke-width="5"/>
+  <path d="M250 150 L250 300" stroke="#0F5A2E" stroke-width="2"/>
+  <path d="M240 148 L250 172 L260 148" stroke="#FBF8F1" stroke-width="6" fill="none" stroke-linejoin="round"/>
+  <rect x="218" y="206" width="64" height="9" fill="#D4B474"/>
+  <circle cx="250" cy="210" r="5" fill="#9FD8C0" stroke="#D4B474" stroke-width="2"/>
+  <!-- arms akimbo -->
+  <path d="M232 160 L200 190 L218 212" stroke="#146B38" stroke-width="17" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M268 160 L300 190 L282 212" stroke="#146B38" stroke-width="17" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M207 200 l12 10 M293 200 l-12 10" stroke="#D4B474" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="221" cy="212" r="8" fill="#F4D9BE"/>
+  <circle cx="279" cy="212" r="8" fill="#F4D9BE"/>
+
+  <!-- neck + head, chin up -->
+  <rect x="243" y="128" width="14" height="18" fill="#F0D2B4"/>
+  <g transform="rotate(-6 250 104)">
+    <circle cx="250" cy="104" r="29" fill="#F4D9BE"/>
+    <!-- topknot with leaf pin -->
+    <path d="M222 102 Q220 72 250 70 Q280 72 278 102 Q272 84 250 84 Q228 84 222 102 Z" fill="#2B2420"/>
+    <ellipse cx="250" cy="60" rx="12" ry="14" fill="#2B2420"/>
+    <rect x="240" y="66" width="20" height="6" fill="#D4B474"/>
+    <path d="M232 52 L270 66" stroke="#D4B474" stroke-width="3" stroke-linecap="round"/>
+    <path d="M266 64 q14 -14 24 -4 q-10 12 -24 4 z" fill="#7FD39B"/>
+    <path d="M268 64 l18 -6" stroke="#1C9950" stroke-width="1.2"/>
+    <path d="M222 102 Q218 112 224 122 L228 104 Z M278 102 Q282 112 276 122 L272 104 Z" fill="#2B2420"/>
+    <!-- face: confident -->
+    <path d="M230 94 l14 -2 M256 92 l14 2" stroke="#2B2420" stroke-width="3.4" stroke-linecap="round"/>
+    <ellipse cx="238" cy="104" rx="3.2" ry="3.8" fill="#2B2420"/>
+    <ellipse cx="262" cy="104" rx="3.2" ry="3.8" fill="#2B2420"/>
+    <circle cx="237" cy="102.5" r="1" fill="#FFFFFF"/><circle cx="261" cy="102.5" r="1" fill="#FFFFFF"/>
+    <ellipse cx="232" cy="116" rx="6" ry="3.4" fill="#E89A8A" opacity="0.6"/>
+    <ellipse cx="268" cy="116" rx="6" ry="3.4" fill="#E89A8A" opacity="0.6"/>
+    <path d="M242 117 q8 9 16 0 z" fill="#A8574A"/>
+  </g>
+  <!-- sapling beside him -->
+  <g transform="translate(316 316)">
+    <path d="M0 0 v-34" stroke="#6B4423" stroke-width="4"/>
+    <ellipse cx="-10" cy="-30" rx="11" ry="6" fill="#7FD39B" transform="rotate(-30 -10 -30)"/>
+    <ellipse cx="10" cy="-38" rx="11" ry="6" fill="#7FD39B" transform="rotate(30 10 -38)"/>
+    <ellipse cx="0" cy="-48" rx="7" ry="10" fill="#4CC27A"/>
+  </g>
+</svg>

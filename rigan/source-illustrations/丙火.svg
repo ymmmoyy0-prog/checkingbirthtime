@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 400" width="405" height="400">
+  <rect width="405" height="400" fill="#E8452C"/>
+  <!-- big bonfire behind -->
+  <path d="M290 330 C250 290 250 230 290 190 C292 230 312 230 304 170 C350 200 360 260 340 300 C356 290 360 270 358 254 C392 290 380 330 350 334 Z" fill="#F59A2A"/>
+  <path d="M300 330 C280 300 282 260 304 236 C308 266 322 262 320 226 C344 252 350 292 334 330 Z" fill="#FFD25A"/>
+  <path d="M276 334 h96" stroke="#5E170D" stroke-width="9" stroke-linecap="round"/>
+  <path d="M282 324 l86 16 M282 340 l86 -16" stroke="#5E170D" stroke-width="7" stroke-linecap="round"/>
+  <!-- sparks -->
+  <g fill="#FFE58A">
+    <circle cx="260" cy="150" r="3"/><circle cx="330" cy="120" r="4"/><circle cx="360" cy="160" r="2.5"/>
+    <circle cx="300" cy="96" r="2.5"/><circle cx="380" cy="110" r="3"/><circle cx="240" cy="190" r="2"/>
+    <circle cx="70" cy="120" r="3"/><circle cx="40" cy="170" r="2.5"/><circle cx="110" cy="70" r="2.5"/>
+  </g>
+  <!-- ground -->
+  <path d="M0 330 Q200 310 405 330 L405 400 L0 400 Z" fill="#BF3520"/>
+  <path d="M0 362 Q200 344 405 362 L405 400 L0 400 Z" fill="#A32D1B"/>
+  <!-- speed lines -->
+  <g stroke="#F7826B" stroke-width="4" stroke-linecap="round">
+    <path d="M30 200 h50"/><path d="M14 230 h70"/><path d="M40 260 h40"/>
+  </g>
+  <ellipse cx="170" cy="340" rx="56" ry="7" fill="#5E170D" opacity="0.35"/>
+
+  <!-- legs: running/leaping -->
+  <path d="M160 262 L126 300 L110 332" stroke="#2B2420" stroke-width="15" fill="none" stroke-linejoin="round"/>
+  <path d="M184 262 L214 296 L242 288" stroke="#2B2420" stroke-width="15" fill="none" stroke-linejoin="round"/>
+  <path d="M96 340 q2 -10 14 -10 h10 v10 z" fill="#FBF8F1"/>
+  <path d="M240 278 q10 -2 14 8 l-2 10 h-12 z" fill="#FBF8F1"/>
+
+  <!-- short jacket (duan da) leaning forward -->
+  <g transform="rotate(10 172 210)">
+    <path d="M150 156 Q172 146 196 156 L202 262 Q172 270 144 262 Z" fill="#F2A33A"/>
+    <path d="M172 152 L196 196" stroke="#C9341D" stroke-width="3"/>
+    <g fill="#C9341D"><circle cx="180" cy="166" r="2.6"/><circle cx="186" cy="178" r="2.6"/><circle cx="192" cy="190" r="2.6"/></g>
+    <rect x="144" y="236" width="58" height="10" fill="#C9341D"/>
+    <path d="M196 240 q16 4 22 16 M198 246 q12 10 12 22" stroke="#C9341D" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M150 258 Q158 248 166 258 Q174 248 182 258 Q190 248 198 258" stroke="#C9341D" stroke-width="3" fill="none"/>
+    <!-- back arm swinging -->
+    <path d="M152 164 Q128 184 126 214" stroke="#F2A33A" stroke-width="17" fill="none" stroke-linecap="round"/>
+    <path d="M126 204 q-8 6 -2 14 q8 0 10 -8 z" fill="#C9341D"/>
+    <circle cx="126" cy="222" r="8" fill="#F4D9BE"/>
+    <!-- front arm: fist raised -->
+    <path d="M192 162 Q214 140 220 110" stroke="#F2A33A" stroke-width="17" fill="none" stroke-linecap="round"/>
+    <path d="M212 122 l16 4" stroke="#C9341D" stroke-width="5" stroke-linecap="round"/>
+    <rect x="212" y="88" width="18" height="20" rx="6" fill="#F4D9BE"/>
+    <path d="M214 96 h14 M214 102 h14" stroke="#E0BFA0" stroke-width="1.4"/>
+  </g>
+
+  <!-- neck + head -->
+  <rect x="166" y="132" width="14" height="18" fill="#F0D2B4"/>
+  <circle cx="176" cy="110" r="29" fill="#F4D9BE"/>
+  <!-- spiky flame hair -->
+  <path d="M146 112 Q140 86 154 78 L150 62 L166 74 L170 54 L182 72 L194 56 L194 76 L212 68 L204 86 Q210 96 206 112 Q198 92 176 92 Q156 94 146 112 Z" fill="#2B2420"/>
+  <!-- headband with fluttering tails -->
+  <path d="M146 100 Q176 88 206 100" stroke="#C9341D" stroke-width="7" fill="none"/>
+  <path d="M148 98 q-24 -6 -40 6 q18 -2 26 6 q-20 6 -30 20 q22 -10 44 -24" fill="#C9341D"/>
+  <!-- face: big grin -->
+  <path d="M158 104 q6 -5 12 -1 M184 103 q6 -4 12 1" stroke="#2B2420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <path d="M159 114 q5 -6 10 0" stroke="#2B2420" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M184 114 q5 -6 10 0" stroke="#2B2420" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="156" cy="124" rx="6" ry="3.6" fill="#E8798A" opacity="0.7"/>
+  <ellipse cx="198" cy="124" rx="6" ry="3.6" fill="#E8798A" opacity="0.7"/>
+  <path d="M164 122 q12 18 26 0 z" fill="#7A1F12"/>
+  <path d="M168 124 q9 4 18 0" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+</svg>

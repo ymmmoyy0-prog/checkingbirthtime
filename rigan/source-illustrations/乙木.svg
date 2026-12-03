@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 400" width="405" height="400">
+  <rect width="405" height="400" fill="#23A55A"/>
+  <!-- soft background foliage -->
+  <circle cx="40" cy="220" r="70" fill="#1E944F"/>
+  <circle cx="370" cy="240" r="80" fill="#1E944F"/>
+  <!-- branch across top -->
+  <path d="M-10 34 Q120 14 220 30 T420 22 L420 46 Q310 52 220 52 Q110 40 -10 58 Z" fill="#6B4423"/>
+  <g fill="#178A46"><ellipse cx="40" cy="30" rx="44" ry="26"/><ellipse cx="120" cy="20" rx="40" ry="22"/><ellipse cx="300" cy="22" rx="46" ry="24"/><ellipse cx="380" cy="34" rx="40" ry="24"/></g>
+  <g fill="#4CC27A"><ellipse cx="70" cy="22" rx="20" ry="12"/><ellipse cx="330" cy="14" rx="22" ry="12"/></g>
+  <!-- ground -->
+  <path d="M0 330 Q200 306 405 330 L405 400 L0 400 Z" fill="#198445"/>
+  <path d="M0 356 Q200 336 405 356 L405 400 L0 400 Z" fill="#15733C"/>
+  <!-- ground flowers -->
+  <g>
+    <g transform="translate(52 344)"><path d="M0 0 v-16" stroke="#7FD39B" stroke-width="2.5"/><g fill="#FFFFFF"><circle cx="-5" cy="-20" r="5"/><circle cx="5" cy="-20" r="5"/><circle cx="0" cy="-25" r="5"/><circle cx="0" cy="-15" r="5"/></g><circle cy="-20" r="3" fill="#F2C230"/></g>
+    <g transform="translate(92 362)"><path d="M0 0 v-14" stroke="#7FD39B" stroke-width="2.5"/><g fill="#F7B3C2"><circle cx="-4" cy="-17" r="4.5"/><circle cx="4" cy="-17" r="4.5"/><circle cx="0" cy="-21" r="4.5"/><circle cx="0" cy="-13" r="4.5"/></g><circle cy="-17" r="2.6" fill="#F2C230"/></g>
+    <g transform="translate(320 350)"><path d="M0 0 v-16" stroke="#7FD39B" stroke-width="2.5"/><g fill="#F7B3C2"><circle cx="-5" cy="-20" r="5"/><circle cx="5" cy="-20" r="5"/><circle cx="0" cy="-25" r="5"/><circle cx="0" cy="-15" r="5"/></g><circle cy="-20" r="3" fill="#F2C230"/></g>
+    <g transform="translate(360 368)"><path d="M0 0 v-12" stroke="#7FD39B" stroke-width="2.5"/><g fill="#FFFFFF"><circle cx="-4" cy="-15" r="4"/><circle cx="4" cy="-15" r="4"/><circle cx="0" cy="-19" r="4"/><circle cx="0" cy="-11" r="4"/></g><circle cy="-15" r="2.4" fill="#F2C230"/></g>
+  </g>
+
+  <!-- vine ropes -->
+  <path d="M134 44 Q130 150 140 262" stroke="#15733C" stroke-width="5" fill="none"/>
+  <path d="M270 44 Q276 150 266 262" stroke="#15733C" stroke-width="5" fill="none"/>
+  <g fill="#7FD39B">
+    <ellipse cx="124" cy="80" rx="9" ry="5" transform="rotate(-30 124 80)"/><ellipse cx="142" cy="110" rx="9" ry="5" transform="rotate(30 142 110)"/>
+    <ellipse cx="126" cy="150" rx="9" ry="5" transform="rotate(-25 126 150)"/><ellipse cx="144" cy="196" rx="9" ry="5" transform="rotate(30 144 196)"/>
+    <ellipse cx="282" cy="86" rx="9" ry="5" transform="rotate(30 282 86)"/><ellipse cx="264" cy="124" rx="9" ry="5" transform="rotate(-30 264 124)"/>
+    <ellipse cx="284" cy="168" rx="9" ry="5" transform="rotate(25 284 168)"/><ellipse cx="262" cy="214" rx="9" ry="5" transform="rotate(-30 262 214)"/>
+  </g>
+  <g>
+    <g transform="translate(132 132)"><g fill="#F7B3C2"><circle cx="-3.5" r="3.5"/><circle cx="3.5" r="3.5"/><circle cy="-3.5" r="3.5"/><circle cy="3.5" r="3.5"/></g><circle r="2" fill="#F2C230"/></g>
+    <g transform="translate(136 230)"><g fill="#FFFFFF"><circle cx="-3.5" r="3.5"/><circle cx="3.5" r="3.5"/><circle cy="-3.5" r="3.5"/><circle cy="3.5" r="3.5"/></g><circle r="2" fill="#F2C230"/></g>
+    <g transform="translate(274 106)"><g fill="#FFFFFF"><circle cx="-3.5" r="3.5"/><circle cx="3.5" r="3.5"/><circle cy="-3.5" r="3.5"/><circle cy="3.5" r="3.5"/></g><circle r="2" fill="#F2C230"/></g>
+    <g transform="translate(270 190)"><g fill="#F7B3C2"><circle cx="-3.5" r="3.5"/><circle cx="3.5" r="3.5"/><circle cy="-3.5" r="3.5"/><circle cy="3.5" r="3.5"/></g><circle r="2" fill="#F2C230"/></g>
+  </g>
+
+  <!-- swing seat shadow -->
+  <ellipse cx="204" cy="348" rx="64" ry="8" fill="#0B4A25" opacity="0.35"/>
+
+  <!-- long flowing hair behind -->
+  <path d="M170 108 Q156 160 166 214 Q160 246 176 262 Q170 236 190 222 L224 222 Q240 238 236 262 Q252 240 244 210 Q256 160 238 108 Z" fill="#3A2A22"/>
+
+  <!-- seat -->
+  <rect x="132" y="256" width="142" height="11" rx="3" fill="#8A5A30"/>
+  <rect x="132" y="256" width="142" height="4" fill="#A87140"/>
+  <!-- skirt draping over seat -->
+  <path d="M166 236 Q204 226 242 236 Q258 254 256 266 L250 330 Q222 342 204 336 Q186 342 158 330 L152 266 Q150 254 166 236 Z" fill="#BFE6C8"/>
+  <path d="M154 262 Q204 276 254 262" stroke="#A8D9B5" stroke-width="2" fill="none"/>
+  <path d="M158 330 Q186 342 204 336 Q222 342 250 330" stroke="#FBF8F1" stroke-width="3" fill="none"/>
+  <path d="M184 252 Q180 290 186 334 M222 252 Q228 290 222 334" stroke="#A8D9B5" stroke-width="2" fill="none"/>
+  <ellipse cx="192" cy="340" rx="8" ry="4.5" fill="#F7B3C2"/>
+  <ellipse cx="218" cy="342" rx="8" ry="4.5" fill="#F7B3C2"/>
+
+  <!-- torso -->
+  <path d="M180 160 Q204 150 228 160 L236 240 Q204 250 172 240 Z" fill="#D7F0DC"/>
+  <path d="M196 158 L210 196 L222 160" stroke="#FBF8F1" stroke-width="5" fill="none" stroke-linejoin="round"/>
+  <path d="M196 158 L210 196" stroke="#D4B474" stroke-width="1.4"/>
+  <rect x="174" y="214" width="60" height="9" fill="#7FD39B"/>
+  <path d="M212 223 q4 14 -4 26 M216 223 q8 12 4 24" stroke="#7FD39B" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- arms reaching to vines, wide soft sleeves -->
+  <path d="M182 168 Q156 176 146 206 L162 218 Q168 196 188 186 Z" fill="#D7F0DC"/>
+  <path d="M146 206 Q140 226 150 238 Q160 230 162 218 Z" fill="#C8E9D0"/>
+  <circle cx="142" cy="204" r="7" fill="#F4D9BE"/>
+  <path d="M226 168 Q252 176 262 206 L246 218 Q240 196 220 186 Z" fill="#D7F0DC"/>
+  <path d="M262 206 Q268 226 258 238 Q248 230 246 218 Z" fill="#C8E9D0"/>
+  <circle cx="266" cy="204" r="7" fill="#F4D9BE"/>
+
+  <!-- floating shawl (pibo) -->
+  <path d="M184 170 Q140 186 120 226 Q104 258 70 270 Q100 272 118 250 Q136 214 186 186 Z" fill="#FBF8F1" opacity="0.6"/>
+  <path d="M226 170 Q286 178 314 214 Q334 240 366 236 Q344 254 316 232 Q290 200 224 186 Z" fill="#FBF8F1" opacity="0.6"/>
+
+  <!-- neck + head (tilted) -->
+  <rect x="197" y="138" width="14" height="16" fill="#F0D2B4"/>
+  <g transform="rotate(-10 204 112)">
+    <circle cx="204" cy="112" r="31" fill="#F4D9BE"/>
+    <!-- soft wavy bangs with center part -->
+    <path d="M172 120 Q166 80 204 76 Q242 80 236 120 Q236 96 216 88 Q206 96 204 88 Q198 96 190 88 Q172 96 172 120 Z" fill="#3A2A22"/>
+    <path d="M172 116 Q160 140 168 162 Q172 150 176 138 Z M236 116 Q248 140 240 162 Q236 150 232 138 Z" fill="#3A2A22"/>
+    <!-- flower crown -->
+    <g transform="translate(182 82)"><g fill="#FFFFFF"><circle cx="-4.5" r="4.5"/><circle cx="4.5" r="4.5"/><circle cy="-4.5" r="4.5"/><circle cy="4.5" r="4.5"/></g><circle r="2.6" fill="#F2C230"/></g>
+    <g transform="translate(204 76)"><g fill="#F7B3C2"><circle cx="-5" r="5"/><circle cx="5" r="5"/><circle cy="-5" r="5"/><circle cy="5" r="5"/></g><circle r="3" fill="#F2C230"/></g>
+    <g transform="translate(226 82)"><g fill="#FFFFFF"><circle cx="-4.5" r="4.5"/><circle cx="4.5" r="4.5"/><circle cy="-4.5" r="4.5"/><circle cy="4.5" r="4.5"/></g><circle r="2.6" fill="#F2C230"/></g>
+    <ellipse cx="193" cy="78" rx="5" ry="2.6" fill="#7FD39B" transform="rotate(-20 193 78)"/>
+    <ellipse cx="216" cy="78" rx="5" ry="2.6" fill="#7FD39B" transform="rotate(20 216 78)"/>
+    <!-- gentle closed eyes -->
+    <path d="M183 114 q6 6 12 0" stroke="#2B2420" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M213 114 q6 6 12 0" stroke="#2B2420" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M184 103 q6 -3 11 -1 M213 102 q5 -2 11 1" stroke="#3A2A22" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="184" cy="126" rx="8" ry="4.5" fill="#F2A7A7" opacity="0.75"/>
+    <ellipse cx="224" cy="126" rx="8" ry="4.5" fill="#F2A7A7" opacity="0.75"/>
+    <path d="M198 128 q6 5 12 0" stroke="#C9645A" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- petals drifting -->
+  <g fill="#F7B3C2">
+    <ellipse cx="80" cy="120" rx="5" ry="3" transform="rotate(30 80 120)"/>
+    <ellipse cx="320" cy="140" rx="5" ry="3" transform="rotate(-20 320 140)"/>
+    <ellipse cx="350" cy="200" rx="4" ry="2.5" transform="rotate(40 350 200)"/>
+    <ellipse cx="60" cy="180" rx="4" ry="2.5" transform="rotate(-30 60 180)"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.9">
+    <ellipse cx="300" cy="90" rx="4" ry="2.5" transform="rotate(20 300 90)"/>
+    <ellipse cx="100" cy="300" rx="4" ry="2.5" transform="rotate(-40 100 300)"/>
+  </g>
+</svg>

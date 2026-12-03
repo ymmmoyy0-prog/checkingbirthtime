@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 400" width="405" height="400">
+  <rect width="405" height="400" fill="#E8452C"/>
+  <!-- dusk hills -->
+  <path d="M0 250 Q100 214 200 236 T405 226 L405 400 L0 400 Z" fill="#D63D25"/>
+  <path d="M0 320 Q200 296 405 316 L405 400 L0 400 Z" fill="#BF3520"/>
+  <path d="M0 360 Q200 342 405 358 L405 400 L0 400 Z" fill="#A32D1B"/>
+  <!-- floating small lanterns far away -->
+  <g>
+    <g transform="translate(60 90)"><circle r="16" fill="#FFB020" opacity="0.25"/><rect x="-6" y="-8" width="12" height="16" rx="5" fill="#FFD25A"/></g>
+    <g transform="translate(340 70)"><circle r="18" fill="#FFB020" opacity="0.25"/><rect x="-7" y="-9" width="14" height="18" rx="6" fill="#FFD25A"/></g>
+    <g transform="translate(370 170)"><circle r="12" fill="#FFB020" opacity="0.25"/><rect x="-5" y="-6" width="10" height="12" rx="4" fill="#FFD25A"/></g>
+    <g transform="translate(40 200)"><circle r="12" fill="#FFB020" opacity="0.25"/><rect x="-5" y="-6" width="10" height="12" rx="4" fill="#FFD25A"/></g>
+    <g transform="translate(300 130)"><circle r="9" fill="#FFB020" opacity="0.25"/><rect x="-4" y="-5" width="8" height="10" rx="3" fill="#FFD25A"/></g>
+  </g>
+  <ellipse cx="202" cy="344" rx="56" ry="7" fill="#5E170D" opacity="0.35"/>
+
+  <!-- skirt (long, still) -->
+  <path d="M176 226 L228 226 L250 340 Q202 350 154 340 Z" fill="#8E1E14"/>
+  <path d="M154 340 Q202 350 250 340" stroke="#D4B474" stroke-width="4" fill="none"/>
+  <ellipse cx="190" cy="344" rx="9" ry="4.5" fill="#2B2420"/>
+  <ellipse cx="214" cy="344" rx="9" ry="4.5" fill="#2B2420"/>
+  <!-- top: warm apricot jacket -->
+  <path d="M178 160 Q202 150 226 160 L232 232 Q202 240 172 232 Z" fill="#F6DCC0"/>
+  <rect x="192" y="148" width="20" height="13" rx="2" fill="#F6DCC0" stroke="#C9341D" stroke-width="2.4"/>
+  <path d="M202 160 L202 232" stroke="#E9C9A8" stroke-width="2"/>
+  <g fill="#C9341D"><circle cx="202" cy="174" r="2.4"/><circle cx="202" cy="190" r="2.4"/></g>
+  <!-- glow from lantern -->
+  <circle cx="202" cy="214" r="70" fill="#FFD25A" opacity="0.18"/>
+  <circle cx="202" cy="214" r="46" fill="#FFE58A" opacity="0.22"/>
+  <!-- sleeves wrapping inwards, both hands cupping the lantern -->
+  <path d="M180 166 Q160 190 172 220 L190 214 Q182 196 192 176 Z" fill="#F6DCC0"/>
+  <path d="M224 166 Q244 190 232 220 L214 214 Q222 196 212 176 Z" fill="#F6DCC0"/>
+  <!-- lantern -->
+  <path d="M202 172 v10" stroke="#2B2420" stroke-width="2"/>
+  <rect x="190" y="180" width="24" height="5" rx="2" fill="#8E1E14"/>
+  <ellipse cx="202" cy="206" rx="22" ry="24" fill="#FFD25A"/>
+  <path d="M190 186 Q182 206 190 226 M202 182 V230 M214 186 Q222 206 214 226" stroke="#F59A2A" stroke-width="1.6" fill="none"/>
+  <ellipse cx="202" cy="210" rx="7" ry="10" fill="#FFF8DC"/>
+  <rect x="190" y="228" width="24" height="5" rx="2" fill="#8E1E14"/>
+  <path d="M198 233 v10 M202 233 v12 M206 233 v10" stroke="#C9341D" stroke-width="2"/>
+  <!-- hands cupping -->
+  <ellipse cx="180" cy="218" rx="8" ry="7" fill="#F4D9BE"/>
+  <ellipse cx="224" cy="218" rx="8" ry="7" fill="#F4D9BE"/>
+
+  <!-- neck + head looking down tenderly -->
+  <rect x="195" y="134" width="14" height="16" fill="#F0D2B4"/>
+  <g transform="rotate(4 202 110)">
+    <circle cx="202" cy="110" r="30" fill="#F4D9BE"/>
+    <!-- bob hair with side braid -->
+    <path d="M170 124 Q164 80 202 76 Q240 80 234 124 L236 134 Q228 128 228 112 Q224 94 202 92 Q180 94 176 112 Q176 128 168 134 Z" fill="#2B2420"/>
+    <path d="M172 120 Q168 144 176 160" stroke="#2B2420" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <g fill="#2B2420"><circle cx="174" cy="138" r="5"/><circle cx="174" cy="150" r="5"/></g>
+    <path d="M170 160 q6 4 12 0 l-6 10 z" fill="#C9341D"/>
+    <!-- hair ribbon -->
+    <path d="M226 86 q12 -10 18 0 q-12 6 -18 0 z M226 86 q4 -14 14 -12 q-4 10 -14 12 z" fill="#C9341D"/>
+    <!-- face: soft, looking down -->
+    <path d="M183 108 q6 4 12 0" stroke="#2B2420" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M209 108 q6 4 12 0" stroke="#2B2420" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M184 100 q5 -3 10 -1 M210 99 q5 -2 10 1" stroke="#2B2420" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="184" cy="121" rx="7" ry="4" fill="#E8798A" opacity="0.6"/>
+    <ellipse cx="220" cy="121" rx="7" ry="4" fill="#E8798A" opacity="0.6"/>
+    <path d="M198 124 q4 4 8 0" stroke="#A8574A" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

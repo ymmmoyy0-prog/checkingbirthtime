@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 400" width="405" height="400">
+  <rect width="405" height="400" fill="#C0782E"/>
+  <g fill="none" stroke="#EBCB8E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <g transform="translate(40 70)"><path d="M0 20 h86 q12 0 12 -10 q0 -12 -14 -10 q2 -16 -16 -16 q-12 0 -16 10 q-6 -14 -22 -10 q-14 4 -10 18 q-14 -2 -16 8 q-2 10 10 10"/><path d="M30 8 q4 -8 12 -4 q6 4 0 10 q-4 3 -7 -1"/></g>
+  </g>
+  <!-- terraced fields -->
+  <path d="M0 190 Q100 172 210 186 T405 176 L405 400 L0 400 Z" fill="#AE6626"/>
+  <path d="M0 236 Q120 214 250 228 T405 222 L405 400 L0 400 Z" fill="#9C5A1E"/>
+  <path d="M0 282 Q140 262 260 276 T405 268 L405 400 L0 400 Z" fill="#8E5420"/>
+  <g stroke="#6E3F17" stroke-width="2" fill="none" opacity="0.8">
+    <path d="M0 312 Q160 292 405 304"/><path d="M0 344 Q170 326 405 338"/><path d="M0 376 Q180 360 405 372"/>
+  </g>
+  <!-- rows of sprouts -->
+  <g stroke="#23A55A" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M40 300 v-12 M40 292 q-7 -2 -9 -9 M40 290 q7 -2 9 -9"/>
+    <path d="M80 296 v-12 M80 288 q-7 -2 -9 -9 M80 286 q7 -2 9 -9"/>
+    <path d="M330 296 v-12 M330 288 q-7 -2 -9 -9 M330 286 q7 -2 9 -9"/>
+    <path d="M370 292 v-12 M370 284 q-7 -2 -9 -9 M370 282 q7 -2 9 -9"/>
+    <path d="M60 340 v-12 M60 332 q-7 -2 -9 -9 M60 330 q7 -2 9 -9"/>
+    <path d="M350 336 v-12 M350 328 q-7 -2 -9 -9 M350 326 q7 -2 9 -9"/>
+  </g>
+  <!-- the glowing sprout she waters -->
+  <circle cx="276" cy="300" r="40" fill="#FFE58A" opacity="0.25"/>
+  <circle cx="276" cy="300" r="22" fill="#FFF3C4" opacity="0.4"/>
+  <g stroke="#23A55A" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M276 318 v-26"/><path d="M276 300 q-14 -2 -16 -16"/><path d="M276 296 q14 -4 16 -18"/>
+  </g>
+  <g fill="#FFF3C4"><path d="M300 270 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2 z"/><path d="M252 276 l1.6 4.4 l4.4 1.6 l-4.4 1.6 l-1.6 4.4 l-1.6 -4.4 l-4.4 -1.6 l4.4 -1.6 z"/></g>
+  <ellipse cx="190" cy="326" rx="60" ry="8" fill="#5E3412" opacity="0.4"/>
+
+  <!-- kneeling figure: skirt folded under -->
+  <path d="M146 324 Q150 280 178 262 L220 262 Q238 290 236 324 Z" fill="#7A4A1E"/>
+  <path d="M146 324 L236 324" stroke="#D4B474" stroke-width="4"/>
+  <ellipse cx="146" cy="322" rx="12" ry="6" fill="#2B2420"/>
+  <!-- apron -->
+  <path d="M178 230 L218 230 L224 300 L172 300 Z" fill="#F3ECDD"/>
+  <!-- torso leaning slightly forward -->
+  <path d="M168 176 Q194 166 218 176 L224 266 Q196 274 166 266 Z" fill="#EBC79A"/>
+  <path d="M186 172 L194 196 L204 172" stroke="#F3ECDD" stroke-width="5" fill="none" stroke-linejoin="round"/>
+  <g fill="#D4B474"><circle cx="200" cy="208" r="2.4"/><circle cx="200" cy="222" r="2.4"/></g>
+  <rect x="166" y="236" width="58" height="8" fill="#9A5E1F"/>
+  <!-- back arm holding can's handle -->
+  <path d="M174 182 Q164 210 180 232" stroke="#EBC79A" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <!-- watering can -->
+  <path d="M196 232 h40 l-4 34 h-32 z" fill="#5C8FB8"/>
+  <path d="M206 232 q10 -18 20 0" stroke="#3E6E94" stroke-width="4" fill="none"/>
+  <path d="M234 246 L268 270" stroke="#5C8FB8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M266 266 l8 2 l-2 8 z" fill="#3E6E94"/>
+  <g fill="#CDE7FA"><circle cx="274" cy="280" r="2"/><circle cx="278" cy="288" r="2"/><circle cx="270" cy="290" r="1.6"/></g>
+  <circle cx="182" cy="236" r="7" fill="#F4D9BE"/>
+  <!-- front arm tilting can -->
+  <path d="M212 184 Q232 206 230 238" stroke="#EBC79A" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <circle cx="232" cy="240" r="7" fill="#F4D9BE"/>
+
+  <!-- neck + head with straw hat -->
+  <rect x="188" y="152" width="14" height="16" fill="#F0D2B4"/>
+  <g transform="rotate(8 196 128)">
+    <circle cx="196" cy="128" r="29" fill="#F4D9BE"/>
+    <path d="M168 132 Q166 108 180 104 L212 104 Q226 108 224 132 Q216 116 196 116 Q176 116 168 132 Z" fill="#2B2420"/>
+    <circle cx="170" cy="138" r="10" fill="#2B2420"/>
+    <!-- straw hat -->
+    <ellipse cx="196" cy="104" rx="50" ry="11" fill="#E9C98F"/>
+    <path d="M168 104 Q170 76 196 74 Q222 76 224 104 Z" fill="#E9C98F"/>
+    <path d="M170 98 Q196 92 222 98" stroke="#C9341D" stroke-width="5" fill="none"/>
+    <path d="M150 106 Q196 114 242 106" stroke="#D9B26E" stroke-width="2" fill="none"/>
+    <!-- gentle smile, eyes on the sprout -->
+    <path d="M182 132 q5 4 10 0" stroke="#2B2420" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M204 132 q5 4 10 0" stroke="#2B2420" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="180" cy="143" rx="7" ry="4" fill="#E89A8A" opacity="0.65"/>
+    <ellipse cx="214" cy="143" rx="7" ry="4" fill="#E89A8A" opacity="0.65"/>
+    <path d="M193 147 q5 5 10 0" stroke="#A8574A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
