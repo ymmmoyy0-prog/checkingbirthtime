@@ -245,7 +245,7 @@
       return '<div class="pc' + (i === 2 ? ' is-day' : '') + '"><span class="pl">' + c[0] + '</span><span class="pg">' + c[1].charAt(0) + '</span><span class="pz">' + c[1].charAt(1) + '</span></div>';
     }).join('');
     $('#r-you').textContent = res.stem + s.el + '的你';
-    $('#r-lines').innerHTML = s.lines.map(function (l) {
+    $('#r-lines').innerHTML = s.traits.map(function (l) {
       return '<div class="line-item"><div class="line-k">' + l[0] + '</div><p class="line-v">' + l[1] + '</p></div>';
     }).join('');
     var m = STEMS[s.mate];
@@ -274,9 +274,9 @@
     $$('.dex-more').forEach(function (m) { m.classList.remove('is-open'); });
     if (wasOn && !force && !scroll) return;
     var s = STEMS[k], grp = btn.closest('.dex-group');
-    $('.dex-body', grp).innerHTML = '<div class="dex-kw">' + s.kw + '</div>' + s.lines.map(function (l) {
-      return '<div class="dex-line"><span>' + l[0] + '</span><span>' + l[2] + '</span></div>';
-    }).join('');
+    $('.dex-body', grp).innerHTML = '<div class="dex-kw">' + s.kw + '</div><div class="dex-tags">' + s.traits.map(function (l) {
+      return '<span>' + l[0] + '</span>';
+    }).join('') + '</div>';
     btn.classList.add('is-on'); btn.setAttribute('aria-expanded', 'true');
     $('.dex-more', grp).classList.add('is-open');
     if (scroll) {
